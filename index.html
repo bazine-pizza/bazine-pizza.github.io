@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#234633">
+  <meta name="description" content="قائمة بيتزا عند بازين مراد في العنصر، الجزائر. اختر البيتزا والحجم واطلب عبر واتساب أو الهاتف.">
+  <title>بيتزا عند بازين مراد | المذاق الفريد</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="بيتزا عند بازين مراد، الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-type"><strong>بيتزا عند بازين مراد</strong><small dir="ltr">PIZZERIA · LE GOÛT UNIQUE</small></span>
+      </a>
+      <nav aria-label="التنقل">
+        <a href="#menu">القائمة</a><a href="#gallery">صورنا</a><a href="#contact">زورونا</a>
+        <button id="theme" class="theme" type="button" aria-label="الوضع الليلي" aria-pressed="false">◐</button>
+      </nav>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <span class="status" id="status">جاري التحقق من أوقات العمل</span>
+          <p class="eyebrow" dir="ltr">LE GOÛT UNIQUE · CHEZ BAZINE MOURAD</p>
+          <h1>بيتزا عند بازين مراد</h1>
+          <p class="hero-lead">المذاق الفريد في العنصر</p>
+          <p>اختر البيتزا المفضلة لديك، واطلبها للاستلام أو لتناولها في المحل.</p>
+          <div class="actions"><a class="btn red" href="#menu">اكتشف القائمة</a><a class="btn outline" href="tel:+213554315844">اتصل بنا</a></div>
+        </div>
+        <div class="hero-photo"><img src="assets/photos/photo-12.jpg" alt="بيتزا من مطبخ بازين مراد" fetchpriority="high"><span class="photo-caption">من مطبخنا في العنصر</span></div>
+      </div>
+    </section>
+    <div class="shell benefits"><div><strong>17 نوعاً من البيتزا</strong><span>اختر ما تحب</span></div><div><strong>عادي أو ميغا</strong><span>حجمان لكل بيتزا</span></div><div><strong>الطلب عبر واتساب</strong><span>أو اتصل بنا مباشرة</span></div></div>
+    <section id="menu" class="shell section">
+      <div class="section-head"><div><p class="kicker">قائمة الطعام</p><h2>بيتزا على ذوقك</h2><p class="subtle">أسعار تجريبية بالدينار الجزائري، يرجى تأكيدها عند الطلب.</p></div><label class="search"><span>ابحث عن البيتزا</span><input id="search" type="search" placeholder="مثلاً: التونة أو الجبن" autocomplete="off"></label></div>
+      <div id="items" class="menu-grid"></div>
+      <p id="empty" class="empty" hidden>لا توجد نتائج مطابقة للبحث.</p>
+      <noscript>يرجى تفعيل جافاسكريبت لعرض القائمة والسلة.</noscript>
+    </section>
+    <section id="gallery" class="gallery-section">
+      <div class="shell section">
+        <div class="section-head"><div><p class="kicker">صور حقيقية</p><h2>من مطبخنا</h2><p class="subtle">إطلالة على أطباقنا وفرن البيتزا.</p></div></div>
+        <div class="gallery" id="photos"></div>
+      </div>
+    </section>
+    <section id="contact" class="shell section">
+      <p class="kicker">أهلاً وسهلاً</p><h2>زورونا في العنصر</h2>
+      <div class="contact-grid">
+        <article class="contact-card">
+          <h3>بيتزا عند بازين مراد</h3>
+          <address>شارع عبد الحميد بن باديس، العنصر 18004، الجزائر</address>
+          <p><a dir="ltr" href="tel:+213554315844">+213 554 315 844</a></p>
+          <h3>أوقات العمل</h3>
+          <dl class="hours"><div><dt>السبت إلى الخميس</dt><dd dir="ltr">09:00 – 17:00</dd></div><div><dt>الجمعة</dt><dd>مغلق</dd></div></dl>
+          <div class="actions"><a class="btn" href="https://wa.me/213554315844" target="_blank" rel="noopener">واتساب</a><a class="btn red" href="tel:+213554315844">اتصال</a><a class="btn bordered" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+Abdelhamid+Ben+Badis+El+Ancer+18004+Algeria" target="_blank" rel="noopener">خرائط Google</a></div>
+        </article>
+        <figure class="original-sign"><img src="assets/enseigne-originale.webp" alt="اللافتة الأصلية لمطعم بيتزا المذاق الفريد" loading="lazy"><figcaption dir="ltr">Pizzeria Le Goût Unique · Chez Bazine Mourad</figcaption></figure>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><span>بيتزا عند بازين مراد · المذاق الفريد</span><a href="#home">العودة للأعلى ↑</a></div></footer>
+  <button class="floating-cart" id="cartBtn" type="button"><span>السلة</span> <b id="count">0</b> <span id="cartPrice">0 دج</span></button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="dlg" aria-labelledby="cartTitle">
+    <div class="dialog-head"><h2 id="cartTitle">سلة الطلب</h2><button class="close" id="closeCart" aria-label="إغلاق" type="button">×</button></div>
+    <div id="lines"></div>
+    <div class="total"><strong>المجموع</strong><strong id="total">0 دج</strong></div>
+    <label class="service">طريقة الطلب<select id="service"><option>استلام من المحل</option><option>الأكل في المحل</option></select></label>
+    <button class="btn order" id="order" type="button">إرسال الطلب عبر واتساب</button>
+    <p class="subtle small">سيتم فتح واتساب برسالة جاهزة. لن يُرسل الطلب إلا بعد تأكيدك هناك.</p>
+  </dialog>
+  <dialog id="photoDialog" aria-label="عرض الصورة"><button class="close photo-close" type="button" id="closePhoto" aria-label="إغلاق">×</button><img id="largePhoto" alt="صورة من مطبخنا"></dialog>
+</body>
+</html>
